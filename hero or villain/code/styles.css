@@ -1,0 +1,79 @@
+img{
+    width:200px;
+    height:200px;
+    border-radius: 50%;
+    margin: 20px 0;
+    box-shadow:0 4px 8px (0,0,0,0.2);
+    object-fit: cover;
+}
+
+
+body{
+    margin:0;
+    font-family:'poppins',sans-serif;
+    transition:all 0.7s ease;
+    overflow-x: hidden;
+}
+section{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+    transition:all 0.7s ease;
+}
+h1{
+    font-size:3rem;
+    margin:10px 0;
+}
+p{
+    font-size:1.3rem;
+    max-width:600px;
+    line-height:1.5;
+}
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    font-size:1rem;
+    border:none;
+    border-radius:25px;
+    cursor: pointer;
+    transition:all 0.3s ease;
+}
+#hero{
+    background:linear-gradient(135deg,#ffcc70,#ff5f00);
+    color:#111;
+    direction:ltr;
+}
+#hero button{
+    background:#111;
+    color:#ffcc70;
+}
+/*villain section*/
+#villain{
+    background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+    color:#eee;
+    direction:rtl;
+    display:none;
+}
+#villain button{
+    background:#eee;
+    color:#302b63;
+}
+/*mirror transform*/
+body.villain-mode #hero{display:none;}
+body.villain-mode #villain{display:flex;}
+
+.fade{
+    opacity: 
+    0;
+    animation:fadeIn 1.2s forwards;
+}
+@keyframes fadeIn{
+    to {opacity: 1; }
+}
+img.mirror{
+    transform:scaleX(-1);
+}
